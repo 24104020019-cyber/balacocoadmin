@@ -41,7 +41,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <div className="footer-inner">
           <div><Brand compact/><p>{isIndonesianPage ? "Ruang belajar Ilmu Ma'ani yang teduh, interaktif, dan bermakna." : "مَسَاحَةٌ تَعْلِيمِيَّةٌ لِفَهْمِ عِلْمِ الْمَعَانِي وَتَذَوُّقِ جَمَالِ اللُّغَةِ الْعَرَبِيَّةِ."}</p></div>
           <div className="footer-note"><Leaf size={16}/> {isIndonesianPage ? "Tumbuh bersama ilmu, memahami keindahan makna." : "بِالْعِلْمِ نَرْتَقِي، وَبِالْفَهْمِ نَتَذَوَّقُ جَمَالَ الْمَعْنَى."}</div>
-          <span className="copyright">© {new Date().getFullYear()} BALACOCO</span>
+          <span className="copyright">© {new Date().getFullYear()} ورقة المعاني</span>
         </div>
       </footer>
     </div>

@@ -23,7 +23,7 @@ export default function HomePage() {
         </div>
         <div className="hero-visual">
           <div className="hero-orbit orbit-a"/><div className="hero-orbit orbit-b"/>
-          <div className="hero-card hero-card-main"><div className="hero-logo-wrap"><CoconutMark size={112}/></div><span className="hero-arabic" dir="rtl" lang="ar">عِلْمُ الْمَعَانِي</span><strong>BALACOCO</strong><small>Grow your knowledge, discover meaning.</small></div>
+          <div className="hero-card hero-card-main"><div className="hero-logo-wrap"><CoconutMark size={112}/></div><span className="hero-arabic" dir="rtl" lang="ar">عِلْمُ الْمَعَانِي</span><strong lang="ar" dir="rtl">ورقة المعاني</strong><small>Grow your knowledge, discover meaning.</small></div>
           <div className="floating-note note-top"><Sparkles size={16}/> Belajar dengan makna</div>
           <div className="floating-note note-bottom"><span className="note-number">09</span><span><b>Pokok bahasan</b><small>Ilmu Ma'ani</small></span></div>
           <div className="leaf-decoration leaf-a">✦</div><div className="leaf-decoration leaf-b">✧</div>
@@ -38,7 +38,7 @@ export default function HomePage() {
     </section>
 
     <section className="section container">
-      <div className="section-heading"><div><span className="eyebrow">MENGAPA BALACOCO?</span><h2>Belajar bahasa, memahami <em>rasa</em> dan makna.</h2></div><p>Bukan sekadar menghafal istilah. BALACOCO mengajakmu memahami alasan di balik susunan kalimat Arab dan efek makna yang dihasilkannya.</p></div>
+      <div className="section-heading"><div><span className="eyebrow">MENGAPA ورقة المعاني?</span><h2>Belajar bahasa, memahami <em>rasa</em> dan makna.</h2></div><p>Bukan sekadar menghafal istilah. ورقة المعاني mengajakmu memahami alasan di balik susunan kalimat Arab dan efek makna yang dihasilkannya.</p></div>
       <div className="feature-grid">{features.map((item) => <article className="feature-card" key={item.title}><div className="feature-icon"><item.icon size={22}/></div><h3>{item.title}</h3><p>{item.text}</p><Link href={item.href}>{item.label} <ArrowRight size={15}/></Link></article>)}</div>
     </section>
 
@@ -49,6 +49,6 @@ export default function HomePage() {
       <div className="objective-grid"><div className="objective-item"><span>01</span><p>Menjelaskan konsep dan ruang lingkup Ilmu Ma'ani.</p></div><div className="objective-item"><span>02</span><p>Mengidentifikasi unsur Ilmu Ma'ani dalam teks Arab.</p></div><div className="objective-item"><span>03</span><p>Menganalisis hubungan struktur kalimat dan konteks.</p></div><div className="objective-item"><span>04</span><p>Menafsirkan tujuan dan keindahan makna suatu ungkapan.</p></div></div>
     </section>
 
-    <section className="container bottom-cta"><div className="bottom-cta-mark"><CoconutMark size={70}/></div><div><span className="eyebrow">SIAP MEMULAI?</span><h2>Temukan makna di balik setiap susunan kata.</h2><p>Mulai perjalanan belajarmu bersama BALACOCO.</p></div><Link href="/materi" className="button button-primary">Mulai sekarang <ArrowRight size={17}/></Link></section>
+    <section className="container bottom-cta"><div className="bottom-cta-mark"><CoconutMark size={70}/></div><div><span className="eyebrow">SIAP MEMULAI?</span><h2>Temukan makna di balik setiap susunan kata.</h2><p>Mulai perjalanan belajarmu bersama ورقة المعاني.</p></div><Link href="/materi" className="button button-primary">Mulai sekarang <ArrowRight size={17}/></Link></section>
   </>;
 }

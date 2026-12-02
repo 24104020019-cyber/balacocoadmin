@@ -4,7 +4,8 @@ import { SiteShell } from "@/components/site-shell";
 import { AuthProvider } from "@/components/auth-provider";
 
 export const metadata: Metadata = {
-  title: "BALACOCO — منصة علم المعاني",
+  applicationName: "ورقة المعاني",
+  title: "ورقة المعاني — منصة علم المعاني",
   description: "مِنَصَّةٌ تَفَاعُلِيَّةٌ لِتَعَلُّمِ عِلْمِ الْمَعَانِي وَتَحْلِيلِ النُّصُوصِ الْعَرَبِيَّةِ.",
   icons: { icon: "/favicon.svg" },
 };

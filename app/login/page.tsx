@@ -33,9 +33,9 @@ export default function LoginPage() {
   return <div className="auth-page container">
     <section className="auth-card">
       <div className="auth-icon"><KeyRound size={22}/></div>
-      <span className="eyebrow">BALACOCO STUDENT SPACE</span>
+      <span className="eyebrow">ورقة المعاني STUDENT SPACE</span>
       <h1>Selamat datang kembali.</h1>
-      <p className="auth-description">Masuk untuk melanjutkan perjalanan belajarmu dan menyimpan progres di BALACOCO.</p>
+      <p className="auth-description">Masuk untuk melanjutkan perjalanan belajarmu dan menyimpan progres di ورقة المعاني.</p>
       {!configured && <div className="auth-alert">Supabase belum dikonfigurasi. Tambahkan <code>NEXT_PUBLIC_SUPABASE_URL</code> dan <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> di environment Vercel.</div>}
       <form className="auth-form" onSubmit={submit}>
         <label>Email</label>
@@ -43,7 +43,7 @@ export default function LoginPage() {
         <label>Password</label>
         <div className="auth-input-wrap"><KeyRound size={17}/><input type="password" autoComplete="current-password" required minLength={6} value={password} onChange={(event) => setPassword(event.target.value)} placeholder="Masukkan password"/></div>
         {error && <p className="auth-error" role="alert">{error}</p>}
-        <button className="button button-primary auth-submit" type="submit" disabled={busy || !configured}>{busy ? "Memproses..." : "Masuk ke BALACOCO"} <ArrowRight size={16}/></button>
+        <button className="button button-primary auth-submit" type="submit" disabled={busy || !configured}>{busy ? "Memproses..." : "Masuk ke ورقة المعاني"} <ArrowRight size={16}/></button>
       </form>
       <p className="auth-switch">Belum punya akun? <Link href="/daftar">Daftar sebagai siswa</Link></p>
       <p className="auth-footnote">Admin juga masuk melalui halaman ini menggunakan akun admin.</p>

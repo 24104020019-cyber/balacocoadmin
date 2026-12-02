@@ -91,7 +91,7 @@ export default function AdminPage() {
   }, [loading, user?.id, profile?.role]);
 
   if (loading || !user) return <div className="container auth-page"><div className="auth-card auth-loading">Memuat dashboard...</div></div>;
-  if (profile?.role !== "admin") return <div className="container page-container"><div className="admin-denied"><ShieldAlert size={28}/><h1>Akses khusus admin</h1><p>Akun ini terdaftar sebagai siswa. Dashboard pemantauan hanya dapat dibuka oleh administrator BALACOCO.</p><p>Jika ini seharusnya akun admin, ubah peran akun melalui SQL Editor Supabase menggunakan instruksi setup.</p></div></div>;
+  if (profile?.role !== "admin") return <div className="container page-container"><div className="admin-denied"><ShieldAlert size={28}/><h1>Akses khusus admin</h1><p>Akun ini terdaftar sebagai siswa. Dashboard pemantauan hanya dapat dibuka oleh administrator ورقة المعاني.</p><p>Jika ini seharusnya akun admin, ubah peran akun melalui SQL Editor Supabase menggunakan instruksi setup.</p></div></div>;
 
   const totalQuizzes = students.reduce((sum, item) => sum + item.quizCount, 0);
   const activeStudents = students.filter((item) => item.completed || item.quizCount || item.practiceCount || item.flashcards).length;
@@ -100,7 +100,7 @@ export default function AdminPage() {
 
   return <div className="container page-container admin-page">
     <div className="page-heading">
-      <div><span className="eyebrow">BALACOCO ADMINISTRATION</span><h1>Dashboard siswa</h1><p>Pantau pendaftaran, aktivitas belajar, dan hasil kuis siswa BALACOCO.</p></div>
+      <div><span className="eyebrow">ورقة المعاني ADMINISTRATION</span><h1>Dashboard siswa</h1><p>Pantau pendaftaran, aktivitas belajar, dan hasil kuis siswa ورقة المعاني.</p></div>
       <button className="button button-ghost admin-refresh" onClick={() => void loadStudents()} disabled={busy}><RefreshCw size={15} className={busy ? "spin" : ""}/> {busy ? "Memuat..." : "Perbarui data"}</button>
     </div>
     <div className="admin-stat-grid">

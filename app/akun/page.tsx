@@ -22,7 +22,7 @@ export default function AccountPage() {
   return <div className="container account-page">
     <section className="account-card">
       <div className="account-avatar"><UserRound size={28}/></div>
-      <span className="eyebrow">AKUN BALACOCO</span>
+      <span className="eyebrow">AKUN ورقة المعاني</span>
       <h1>Halo, {profile?.display_name || user.email?.split("@")[0] || "Pengguna"}!</h1>
       <p>{user.email}</p>
       <span className={`role-pill ${isAdmin ? "role-admin" : "role-student"}`}>{isAdmin ? "Administrator" : "Siswa"}</span>

@@ -42,7 +42,7 @@ export default function RegisterPage() {
   return <div className="auth-page container">
     <section className="auth-card">
       <div className="auth-icon"><UserRound size={22}/></div>
-      <span className="eyebrow">MULAI BELAJAR BERSAMA BALACOCO</span>
+      <span className="eyebrow">MULAI BELAJAR BERSAMA ورقة المعاني</span>
       <h1>Buat akun siswamu.</h1>
       <p className="auth-description">Daftar secara mandiri. Akun siswa dibuat otomatis tanpa menunggu persetujuan admin.</p>
       <form className="auth-form" onSubmit={submit}>
